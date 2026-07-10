@@ -36,15 +36,15 @@ This repository is part of my Full Stack Development learning journey.
 
 ### 🐶 Dogs Profile
 
-<img src="<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2a66c950-d739-499d-9aea-4d1e0c7f0a96" />
-" width="900">
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2a66c950-d739-499d-9aea-4d1e0c7f0a96" />
+
 
 <br><br>
 
 ### 🐱 Cats Profile
 
-<img src="<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3cc08a96-162a-44d9-8d76-02651d20f884" />
-" width="900">
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3cc08a96-162a-44d9-8d76-02651d20f884" />
+
 
 </div>
 
